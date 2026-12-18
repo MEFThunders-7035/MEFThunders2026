@@ -1,0 +1,183 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 13.54709090909091,
+        "y": 5.62225
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 12.062909090909091,
+        "y": 5.632556818181818
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 10.187068181818184,
+        "y": 6.065443181818182
+      },
+      "prevControl": {
+        "x": 10.921310888608124,
+        "y": 5.417581969944705
+      },
+      "nextControl": {
+        "x": 9.99960871797691,
+        "y": 6.230848591089893
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 8.88840909090909,
+        "y": 6.642625000000001
+      },
+      "prevControl": {
+        "x": 9.084238636363635,
+        "y": 6.946676136363637
+      },
+      "nextControl": {
+        "x": 8.692579545454544,
+        "y": 6.338573863636364
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 8.909022727272728,
+        "y": 1.6128977272727276
+      },
+      "prevControl": {
+        "x": 8.852550106768156,
+        "y": 1.8564359031986934
+      },
+      "nextControl": {
+        "x": 9.073931818181817,
+        "y": 0.9017272727272735
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 10.784863636363637,
+        "y": 0.6028295454545458
+      },
+      "prevControl": {
+        "x": 9.873097867150028,
+        "y": 0.6788100262223455
+      },
+      "nextControl": {
+        "x": 11.034000075924856,
+        "y": 0.5820681754911111
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 11.351738636363637,
+        "y": 0.6028295454545458
+      },
+      "prevControl": {
+        "x": 11.042534090909092,
+        "y": 0.5925227272727271
+      },
+      "nextControl": {
+        "x": 11.601599863108417,
+        "y": 0.6111582530127055
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 10.351977272727275,
+        "y": 0.9326477272727276
+      },
+      "prevControl": {
+        "x": 11.159920385436967,
+        "y": 0.4421108374132756
+      },
+      "nextControl": {
+        "x": 10.063386363636363,
+        "y": 1.1078636363636372
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 10.48596590909091,
+        "y": 2.190079545454546
+      },
+      "prevControl": {
+        "x": 10.114920454545453,
+        "y": 1.9736363636363636
+      },
+      "nextControl": {
+        "x": 10.701910634315515,
+        "y": 2.316047301835566
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 13.54709090909091,
+        "y": 2.3240681818181814
+      },
+      "prevControl": {
+        "x": 12.464875,
+        "y": 2.5018607954545447
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.12,
+      "rotationDegrees": 180.0
+    },
+    {
+      "waypointRelativePos": 1.861635220125786,
+      "rotationDegrees": -158.43200955294805
+    },
+    {
+      "waypointRelativePos": 2.867924528301869,
+      "rotationDegrees": -141.1592621597951
+    },
+    {
+      "waypointRelativePos": 4.817610062893082,
+      "rotationDegrees": 180.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 1.5,
+    "maxAcceleration": 1.0,
+    "maxAngularVelocity": 90.0,
+    "maxAngularAcceleration": 180.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -179.60211903816545
+  },
+  "useDefaultConstraints": false
+}
