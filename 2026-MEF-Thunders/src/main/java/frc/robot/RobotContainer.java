@@ -33,9 +33,6 @@ import edu.wpi.first.wpilibj2.command.ConditionalCommand;
 
 public class RobotContainer {
 
-
-private final LocalizationSubsystem localizationSubsystem = new LocalizationSubsystem(); // Add this line
-
 // Ensure this matches whatever controller you are actually using!
 private final CommandXboxController driverController = new CommandXboxController(0);
 
@@ -55,7 +52,6 @@ private final CommandXboxController driverController = new CommandXboxController
   private final ShooterEncoder shooterEncoder = new ShooterEncoder();
   // driveSubsystem ve shooterEncoder objelerini parametre olarak veriyoruz:
   private final ShooterSubsystem shooter = new ShooterSubsystem(shooterEncoder, driveSubsystem);
-  private final ElevatorSubsystem elevator = new ElevatorSubsystem();
   private final RollerCommand rollerCommand = new RollerCommand();
 
   private final LEDSubsystem ledSubsystem = new LEDSubsystem();
@@ -64,12 +60,6 @@ private final CommandXboxController driverController = new CommandXboxController
 
   //REACTIVATE AFTER FIXING ISSUE
   //private final IntakeSubsystem IntakeSubsystem = new IntakeSubsystem();
-
-  private final MotorTestSubsystem m_motorTest = new MotorTestSubsystem();
-    private final CommandXboxController m_driverController = new CommandXboxController(0);
-  
-
-  private final KrakenTestSubsystem m_krakenTest = new KrakenTestSubsystem();
 
   private final IntakeEncoder intakeEncoder = new IntakeEncoder();  
 
@@ -218,6 +208,8 @@ private final CommandXboxController driverController = new CommandXboxController
       )
       )
     );
+
+    driverController.leftTrigger().whileTrue(intakeSubsystem.runRollerWhileHeldCommand());
     
         //driverController.leftTrigger(0.5).toggleOnTrue(shooter.reverseShooterCommand());
         /*driverController.x().onTrue(

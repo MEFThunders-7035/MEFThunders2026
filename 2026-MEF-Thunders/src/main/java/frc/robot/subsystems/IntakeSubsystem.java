@@ -254,6 +254,15 @@ public class IntakeSubsystem extends SubsystemBase {
         return stopIntakeCommand().andThen(retractIntakeCommand());
     }
 
+    // Basılı tutulduğu sürece sadece roller'ı döndürür, bırakınca durdurur.
+    // "this" yerine "Commands.startEnd" kullanıldığı için pivot (deploy/retract) komutunu kesmez.
+    public Command runRollerWhileHeldCommand() {
+        return Commands.startEnd(
+            () -> rollerMotor.set(0.70),
+            () -> rollerMotor.set(0.0)
+        ).withName("Run Roller While Held");
+    }
+
     @Override
     public void periodic() {
         // Robot Disable iken hedefi mevcut tura eşitle ki Enable anında kıpırdamasın

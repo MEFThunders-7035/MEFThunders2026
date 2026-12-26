@@ -57,7 +57,7 @@ public final class Constants {
       // Angular offsets of the modules relative to the chassis in radians
       public static final double kFrontLeftChassisAngularOffset = 0;
       public static final double kFrontRightChassisAngularOffset = 0;
-      public static final double kBackLeftChassisAngularOffset = (Math.PI/2);
+      public static final double kBackLeftChassisAngularOffset = (Math.PI/2 + 0.153);
       public static final double kBackRightChassisAngularOffset = (Math.PI);
       public static final SwerveDriveKinematics kDriveKinematics =
           new SwerveDriveKinematics(

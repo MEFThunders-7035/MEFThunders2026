@@ -61,7 +61,7 @@ public class ShooterSubsystem extends SubsystemBase {
     private final double KRAKEN_kG = 0.15;
 
     // 5. FLYWHEEL HIZLARI:
-    private final double SHOOT_SPEED = -0.6;
+    private final double SHOOT_SPEED = -0.3;
     private final double REVERSE_SPEED = 0.3;
 
     // =========================================================================
